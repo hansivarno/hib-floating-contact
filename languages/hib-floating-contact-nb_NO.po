@@ -1,0 +1,345 @@
+# Norwegian Bokmål (Norway) translations for HIB Floating Contact.
+# Copyright (C) 2026 Hans Ivar Bendiksen
+# This file is distributed under the same license as the HIB Floating
+# Contact project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: HIB Floating Contact 1.0.1\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-15 00:00+0000\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Hans Ivar Bendiksen\n"
+"Language: nb_NO\n"
+"Language-Team: Bokmål\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.10.3\n"
+
+#: panel.php:59
+msgid "Access denied."
+msgstr "Ingen tilgang."
+
+#: product.php:52
+msgid "Add at least one valid public contact method below."
+msgstr "Legg til minst én gyldig offentlig kontaktmetode nedenfor."
+
+#: hib-floating-contact.php:203
+msgid "Adjust the block in the settings sidebar."
+msgstr "Tilpass blokken i sidepanelet for innstillinger."
+
+#: product.php:47
+msgid "Appearance"
+msgstr "Utseende"
+
+#: product.php:58
+msgid "Bubble"
+msgstr "Boble"
+
+#: product.php:58
+msgid "Business"
+msgstr "Bedrift"
+
+#: product.php:65
+msgid "Button color"
+msgstr "Knappefarge"
+
+#: product.php:54
+msgid "Button text (optional)"
+msgstr "Knappetekst (valgfritt)"
+
+#: product.php:66
+msgid "Button text and icon"
+msgstr "Knappetekst og ikon"
+
+#: product.php:276
+msgid "Check these contact details"
+msgstr "Kontroller disse kontaktopplysningene"
+
+#: hib-floating-contact.php:202 panel.php:153
+msgid "Choose image"
+msgstr "Velg bilde"
+
+#: product.php:58
+msgid "Compact"
+msgstr "Kompakt"
+
+#: product.php:58
+msgid "Contact Card"
+msgstr "Kontaktkort"
+
+#: product.php:46
+msgid "Contact button"
+msgstr "Kontaktknapp"
+
+#: product.php:75
+msgid "Contact methods"
+msgstr "Kontaktmetoder"
+
+#: product.php:296
+msgid "Contact us"
+msgstr "Kontakt oss"
+
+#: product.php:80
+msgid "Custom label"
+msgstr "Egen etikett"
+
+#: product.php:35
+msgid "Custom link"
+msgstr "Egen lenke"
+
+#: product.php:82
+msgid "Custom local icon"
+msgstr "Eget lokalt ikon"
+
+#: panel.php:198
+msgid "Dark mode"
+msgstr "Mørk modus"
+
+#: product.php:57
+msgid "Design"
+msgstr "Design"
+
+#: product.php:68
+msgid "Distance from screen edge (px)"
+msgstr "Avstand fra skjermkant (px)"
+
+#: product.php:75
+msgid ""
+"Drag the handles or use the arrow buttons to reorder. Open a row to enter"
+" its details."
+msgstr ""
+"Dra i håndtakene eller bruk pilknappene for å endre rekkefølge. Åpne en "
+"rad for å legge inn informasjon."
+
+#: product.php:240
+msgid "Drag to reorder"
+msgstr "Dra for å flytte"
+
+#: product.php:24 product.php:62
+msgid "Email"
+msgstr "E-post"
+
+#: product.php:78
+msgid "Enabled"
+msgstr "Aktivert"
+
+#: product.php:21
+msgid "Enter a full HTTPS URL."
+msgstr "Skriv inn en fullstendig HTTPS-adresse."
+
+#: product.php:20
+msgid "Enter a street address, city and country."
+msgstr "Skriv inn gateadresse, by og land."
+
+#: product.php:32
+msgid "Enter your full LinkedIn profile or company URL."
+msgstr "Skriv inn hele lenken til LinkedIn-profilen eller bedriftssiden."
+
+#: product.php:19
+msgid "Enter your username without the site address."
+msgstr "Skriv inn brukernavnet uten nettadressen."
+
+#: panel.php:211
+msgid "Erase settings when this plugin is deleted"
+msgstr "Fjern innstillingene når utvidelsen slettes"
+
+#: product.php:282
+msgid "Example only. Add a contact method before publishing."
+msgstr "Bare et eksempel. Legg til en kontaktmetode før publisering."
+
+#: product.php:53
+msgid "Go directly to the first enabled method"
+msgstr "Gå rett til første aktive kontaktmetode"
+
+#: product.php:70
+msgid "Hide on these page or post IDs"
+msgstr "Skjul på sider og innlegg med disse ID-ene"
+
+#: product.php:55
+msgid "How can we help?"
+msgstr "Hva kan vi hjelpe med?"
+
+#: product.php:81
+msgid "Icon color"
+msgstr "Ikonfarge"
+
+#: product.php:18
+msgid "Include the country code, for example +1 202 555 0142."
+msgstr "Ta med landskoden, for eksempel +1 202 555 0142."
+
+#: product.php:50
+msgid "Left"
+msgstr "Venstre"
+
+#: panel.php:218
+msgid "Live preview"
+msgstr "Forhåndsvisning"
+
+#: product.php:61
+msgid "Main icon"
+msgstr "Hovedikon"
+
+#: product.php:55
+msgid "Menu introduction"
+msgstr "Innledning i menyen"
+
+#: product.php:62
+msgid "Message"
+msgstr "Melding"
+
+#: product.php:58
+msgid "Minimal"
+msgstr "Minimal"
+
+#: product.php:49
+msgid "Mobile"
+msgstr "Mobil"
+
+#: product.php:74
+msgid "Mobile distance (px)"
+msgstr "Mobilavstand (px)"
+
+#: product.php:239
+msgid "Move canceled"
+msgstr "Flytting avbrutt"
+
+#: product.php:238
+msgid "Move down"
+msgstr "Flytt ned"
+
+#: product.php:238
+msgid "Move up"
+msgstr "Flytt opp"
+
+#: product.php:75
+msgid "Order of methods"
+msgstr "Rekkefølge på kontaktmetoder"
+
+#: panel.php:190
+msgid "Original settings restored."
+msgstr "Standardinnstillingene er gjenopprettet."
+
+#: product.php:62
+msgid "Person"
+msgstr "Person"
+
+#: product.php:23 product.php:62
+msgid "Phone"
+msgstr "Telefon"
+
+#: product.php:48
+msgid "Placement"
+msgstr "Plassering"
+
+#: panel.php:208
+msgid "Plugin preferences"
+msgstr "Valg for utvidelsen"
+
+#: product.php:64
+msgid "Portrait or logo"
+msgstr "Portrett eller logo"
+
+#: product.php:239
+msgid "Position"
+msgstr "Plass"
+
+#: panel.php:39
+msgid "Preview unavailable. Check your values and try again."
+msgstr "Forhåndsvisning er utilgjengelig. Sjekk verdiene og prøv igjen."
+
+#: hib-floating-contact.php:202
+msgid "Remove"
+msgstr "Fjern"
+
+#: panel.php:225
+msgid "Restore defaults"
+msgstr "Gjenopprett standardvalg"
+
+#: panel.php:40
+msgid "Restore the original settings?"
+msgstr "Gjenopprette de opprinnelige innstillingene?"
+
+#: product.php:58
+msgid "Retro"
+msgstr "Retro"
+
+#: product.php:50
+msgid "Right"
+msgstr "Høyre"
+
+#: product.php:25
+msgid "SMS"
+msgstr "SMS"
+
+#: panel.php:224
+msgid "Save changes"
+msgstr "Lagre endringer"
+
+#: product.php:36
+msgid "Second custom link"
+msgstr "Ekstra lenke"
+
+#: product.php:62
+msgid "Send"
+msgstr "Send"
+
+#: product.php:69
+msgid "Separate IDs with commas or leave blank for the whole site."
+msgstr "Skill ID-ene med komma, eller la feltet stå tomt for hele nettstedet."
+
+#: panel.php:179
+msgid "Settings"
+msgstr "Innstillinger"
+
+#: panel.php:190
+msgid "Settings saved."
+msgstr "Innstillingene er lagret."
+
+#: product.php:72
+msgid "Show button text on mobile"
+msgstr "Vis knappetekst på mobil"
+
+#: product.php:52
+msgid "Show contact button"
+msgstr "Vis kontaktknapp"
+
+#: product.php:71
+msgid "Show on mobile"
+msgstr "Vis på mobil"
+
+#: product.php:69
+msgid "Show only on these page or post IDs"
+msgstr "Vis bare på sider og innlegg med disse ID-ene"
+
+#: product.php:67
+msgid "Side"
+msgstr "Side"
+
+#: product.php:73
+msgid "Side on mobile"
+msgstr "Side på mobil"
+
+#: product.php:64
+msgid "Use a local image. Remote images are omitted for privacy."
+msgstr "Bruk et lokalt bilde. Eksterne bilder utelates av personvernhensyn."
+
+#: product.php:24
+msgid "Use a public contact address."
+msgstr "Bruk en offentlig kontaktadresse."
+
+#: product.php:29
+msgid ""
+"Use an international phone number starting with + or a signal.me HTTPS "
+"link."
+msgstr ""
+"Oppgi et internasjonalt nummer som starter med + eller en HTTPS-lenke til"
+" signal.me."
+
+#: panel.php:196
+msgid "User guide"
+msgstr "Brukerveiledning"
+

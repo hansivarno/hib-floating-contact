@@ -1,0 +1,339 @@
+# Translations template for HIB Floating Contact.
+# Copyright (C) 2026 Hans Ivar Bendiksen
+# This file is distributed under the same license as the HIB Floating
+# Contact project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: HIB Floating Contact 1.0.1\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-15 00:00+0000\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Hans Ivar Bendiksen\n"
+"Language-Team: Bokmål\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.10.3\n"
+
+#: panel.php:59
+msgid "Access denied."
+msgstr ""
+
+#: product.php:52
+msgid "Add at least one valid public contact method below."
+msgstr ""
+
+#: hib-floating-contact.php:203
+msgid "Adjust the block in the settings sidebar."
+msgstr ""
+
+#: product.php:47
+msgid "Appearance"
+msgstr ""
+
+#: product.php:58
+msgid "Bubble"
+msgstr ""
+
+#: product.php:58
+msgid "Business"
+msgstr ""
+
+#: product.php:65
+msgid "Button color"
+msgstr ""
+
+#: product.php:54
+msgid "Button text (optional)"
+msgstr ""
+
+#: product.php:66
+msgid "Button text and icon"
+msgstr ""
+
+#: product.php:276
+msgid "Check these contact details"
+msgstr ""
+
+#: hib-floating-contact.php:202 panel.php:153
+msgid "Choose image"
+msgstr ""
+
+#: product.php:58
+msgid "Compact"
+msgstr ""
+
+#: product.php:58
+msgid "Contact Card"
+msgstr ""
+
+#: product.php:46
+msgid "Contact button"
+msgstr ""
+
+#: product.php:75
+msgid "Contact methods"
+msgstr ""
+
+#: product.php:296
+msgid "Contact us"
+msgstr ""
+
+#: product.php:80
+msgid "Custom label"
+msgstr ""
+
+#: product.php:35
+msgid "Custom link"
+msgstr ""
+
+#: product.php:82
+msgid "Custom local icon"
+msgstr ""
+
+#: panel.php:198
+msgid "Dark mode"
+msgstr ""
+
+#: product.php:57
+msgid "Design"
+msgstr ""
+
+#: product.php:68
+msgid "Distance from screen edge (px)"
+msgstr ""
+
+#: product.php:75
+msgid ""
+"Drag the handles or use the arrow buttons to reorder. Open a row to enter"
+" its details."
+msgstr ""
+
+#: product.php:240
+msgid "Drag to reorder"
+msgstr ""
+
+#: product.php:24 product.php:62
+msgid "Email"
+msgstr ""
+
+#: product.php:78
+msgid "Enabled"
+msgstr ""
+
+#: product.php:21
+msgid "Enter a full HTTPS URL."
+msgstr ""
+
+#: product.php:20
+msgid "Enter a street address, city and country."
+msgstr ""
+
+#: product.php:32
+msgid "Enter your full LinkedIn profile or company URL."
+msgstr ""
+
+#: product.php:19
+msgid "Enter your username without the site address."
+msgstr ""
+
+#: panel.php:211
+msgid "Erase settings when this plugin is deleted"
+msgstr ""
+
+#: product.php:282
+msgid "Example only. Add a contact method before publishing."
+msgstr ""
+
+#: product.php:53
+msgid "Go directly to the first enabled method"
+msgstr ""
+
+#: product.php:70
+msgid "Hide on these page or post IDs"
+msgstr ""
+
+#: product.php:55
+msgid "How can we help?"
+msgstr ""
+
+#: product.php:81
+msgid "Icon color"
+msgstr ""
+
+#: product.php:18
+msgid "Include the country code, for example +1 202 555 0142."
+msgstr ""
+
+#: product.php:50
+msgid "Left"
+msgstr ""
+
+#: panel.php:218
+msgid "Live preview"
+msgstr ""
+
+#: product.php:61
+msgid "Main icon"
+msgstr ""
+
+#: product.php:55
+msgid "Menu introduction"
+msgstr ""
+
+#: product.php:62
+msgid "Message"
+msgstr ""
+
+#: product.php:58
+msgid "Minimal"
+msgstr ""
+
+#: product.php:49
+msgid "Mobile"
+msgstr ""
+
+#: product.php:74
+msgid "Mobile distance (px)"
+msgstr ""
+
+#: product.php:239
+msgid "Move canceled"
+msgstr ""
+
+#: product.php:238
+msgid "Move down"
+msgstr ""
+
+#: product.php:238
+msgid "Move up"
+msgstr ""
+
+#: product.php:75
+msgid "Order of methods"
+msgstr ""
+
+#: panel.php:190
+msgid "Original settings restored."
+msgstr ""
+
+#: product.php:62
+msgid "Person"
+msgstr ""
+
+#: product.php:23 product.php:62
+msgid "Phone"
+msgstr ""
+
+#: product.php:48
+msgid "Placement"
+msgstr ""
+
+#: panel.php:208
+msgid "Plugin preferences"
+msgstr ""
+
+#: product.php:64
+msgid "Portrait or logo"
+msgstr ""
+
+#: product.php:239
+msgid "Position"
+msgstr ""
+
+#: panel.php:39
+msgid "Preview unavailable. Check your values and try again."
+msgstr ""
+
+#: hib-floating-contact.php:202
+msgid "Remove"
+msgstr ""
+
+#: panel.php:225
+msgid "Restore defaults"
+msgstr ""
+
+#: panel.php:40
+msgid "Restore the original settings?"
+msgstr ""
+
+#: product.php:58
+msgid "Retro"
+msgstr ""
+
+#: product.php:50
+msgid "Right"
+msgstr ""
+
+#: product.php:25
+msgid "SMS"
+msgstr ""
+
+#: panel.php:224
+msgid "Save changes"
+msgstr ""
+
+#: product.php:36
+msgid "Second custom link"
+msgstr ""
+
+#: product.php:62
+msgid "Send"
+msgstr ""
+
+#: product.php:69
+msgid "Separate IDs with commas or leave blank for the whole site."
+msgstr ""
+
+#: panel.php:179
+msgid "Settings"
+msgstr ""
+
+#: panel.php:190
+msgid "Settings saved."
+msgstr ""
+
+#: product.php:72
+msgid "Show button text on mobile"
+msgstr ""
+
+#: product.php:52
+msgid "Show contact button"
+msgstr ""
+
+#: product.php:71
+msgid "Show on mobile"
+msgstr ""
+
+#: product.php:69
+msgid "Show only on these page or post IDs"
+msgstr ""
+
+#: product.php:67
+msgid "Side"
+msgstr ""
+
+#: product.php:73
+msgid "Side on mobile"
+msgstr ""
+
+#: product.php:64
+msgid "Use a local image. Remote images are omitted for privacy."
+msgstr ""
+
+#: product.php:24
+msgid "Use a public contact address."
+msgstr ""
+
+#: product.php:29
+msgid ""
+"Use an international phone number starting with + or a signal.me HTTPS "
+"link."
+msgstr ""
+
+#: panel.php:196
+msgid "User guide"
+msgstr ""
+
