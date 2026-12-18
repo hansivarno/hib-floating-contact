@@ -4,7 +4,7 @@ Tags: floating contact, contact buttons, phone, messaging
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -29,7 +29,7 @@ A customer halfway down a long page may want directions, a quick call or a writt
 
 Open HIB Tools → Floating Contact. Expand a contact method, enable it and enter its public destination. Use international numbers, a public email address, a social username or a street address as indicated. Drag the handles or use the up and down buttons. Save and visit an included page. The button appears automatically. No shortcode or block is needed.
 
-If no button appears, check the main switch, method switches, valid values, included IDs and mobile setting. WhatsApp needs a country code. For Signal use a number starting with + or a signal.me HTTPS link. LinkedIn expects a full LinkedIn URL. Custom links require HTTPS. The preview prints destinations without opening them. Sample contacts are never published.
+If no button appears, check the main switch, method switches, valid values, included IDs and mobile setting. WhatsApp needs a country code. For Signal use a number starting with + or a signal.me HTTPS link. LinkedIn expects a full LinkedIn URL. Custom links require HTTPS. The button automatically makes room for the Web Wizard chat button and the Frontlight lock. Back to Top moves above the contact button when needed. The preview prints destinations without opening them. Sample contacts are never published.
 
 [Read the HIB Floating Contact guide](https://www.hansivar.no/hib-floating-contact.html#how)
 
@@ -76,6 +76,13 @@ Deactivation keeps your settings. To remove them on deletion, select Erase setti
 
 == Changelog ==
 
+= 1.0.3 =
+
+* Stack the contact button with other floating controls on phones and larger screens.
+* Keep the contact menu scrollable when the button moves up to make room.
+* Allow space for the Footer Manager mobile dock, FrontPage navigation arrows and Header Master search controls.
+* Use WordPress.org updates and keep the settings page focused on this plugin.
+
 = 1.0.2 =
 
 * Add optional, private website sharing for site administrators. Sharing is off by default.
@@ -96,7 +103,7 @@ Deactivation keeps your settings. To remove them on deletion, select Erase setti
 
 == Upgrade Notice ==
 
-= 1.0.2 =
+= 1.0.3 =
 
 This edition uses WordPress.org updates. Existing settings and content are preserved when you replace the previous HIB edition in place.
 

@@ -3,7 +3,7 @@
  * Plugin Name: HIB Floating Contact
  * Plugin URI: https://www.hansivar.no/hib-floating-contact.html
  * Description: Add floating contact buttons for calls, email, messaging, and directions. Choose where the menu appears on desktop and mobile.
- * Version: 1.0.2
+ * Version: 1.0.3
  * Author: Hans Ivar Bendiksen
  * Author URI: https://www.hansivar.no/
  * License: GPL-2.0-or-later
@@ -22,7 +22,7 @@ defined( 'ABSPATH' ) || exit;
 
 const SLUG        = 'hib-floating-contact';
 const TITLE       = 'HIB Floating Contact';
-const VERSION     = '1.0.2';
+const VERSION     = '1.0.3';
 const DIR         = __DIR__ . '/';
 const OPTION      = 'hib_floating_contact_options';
 const BLOCK       = '';

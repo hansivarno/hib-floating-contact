@@ -6,7 +6,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: HIB Floating Contact 1.0.2\n"
+"Project-Id-Version: HIB Floating Contact 1.0.3\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-12-15 00:00+0000\n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
@@ -55,7 +55,7 @@ msgstr "Knappetekst (valgfritt)"
 msgid "Button text and icon"
 msgstr "Knappetekst og ikon"
 
-#: product.php:276
+#: product.php:287
 msgid "Check these contact details"
 msgstr "Kontroller disse kontaktopplysningene"
 
@@ -79,7 +79,7 @@ msgstr "Kontaktknapp"
 msgid "Contact methods"
 msgstr "Kontaktmetoder"
 
-#: product.php:296
+#: product.php:307
 msgid "Contact us"
 msgstr "Kontakt oss"
 
@@ -115,7 +115,7 @@ msgstr ""
 "Dra i håndtakene eller bruk pilknappene for å endre rekkefølge. Åpne en "
 "rad for å legge inn informasjon."
 
-#: product.php:240
+#: product.php:251
 msgid "Drag to reorder"
 msgstr "Dra for å flytte"
 
@@ -147,7 +147,7 @@ msgstr "Skriv inn brukernavnet uten nettadressen."
 msgid "Erase settings when this plugin is deleted"
 msgstr "Fjern innstillingene når utvidelsen slettes"
 
-#: product.php:282
+#: product.php:293
 msgid "Example only. Add a contact method before publishing."
 msgstr "Bare et eksempel. Legg til en kontaktmetode før publisering."
 
@@ -209,15 +209,15 @@ msgstr "Mobil"
 msgid "Mobile distance (px)"
 msgstr "Mobilavstand (px)"
 
-#: product.php:239
+#: product.php:250
 msgid "Move canceled"
 msgstr "Flytting avbrutt"
 
-#: product.php:238
+#: product.php:249
 msgid "Move down"
 msgstr "Flytt ned"
 
-#: product.php:238
+#: product.php:249
 msgid "Move up"
 msgstr "Flytt opp"
 
@@ -253,7 +253,7 @@ msgstr "Valg for utvidelsen"
 msgid "Portrait or logo"
 msgstr "Portrett eller logo"
 
-#: product.php:239
+#: product.php:250
 msgid "Position"
 msgstr "Plass"
 

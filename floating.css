@@ -1,0 +1,15 @@
+/* Move the hit target with its artwork. Leave hover transforms and saved offsets intact. */
+.hibe-fc:not(.hibe-fc-preview), button.hibbt:not(.hibbt-preview),
+#hibww-floating-wrapper:not(:has(#hibww-floating-bubble.hibww-hidden)),
+#hib-lock-trigger, [data-hib-floating]:not([data-hib-floating="anchor"]) {
+	translate: var(--hib-float-shift, none);
+}
+/* Older Back to Top releases also calculated a contact-only lift. Use just the configured base. */
+button.hibbt:not(.hibbt-preview) { bottom: var(--hibbt-base); }
+/* Do not animate the lock through its neighbors. */
+#hib-lock-trigger {
+	transition-property: transform, opacity, visibility, box-shadow, background-color;
+}
+.hibe-fc:not(.hibe-fc-preview) .hibe-fc-menu {
+	max-height: max(60px, var(--hib-menu-room, calc(100dvh - var(--fc-bottom) - 145px)) - env(safe-area-inset-top, 0px));
+}

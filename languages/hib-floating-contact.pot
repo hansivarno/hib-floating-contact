@@ -6,7 +6,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: HIB Floating Contact 1.0.2\n"
+"Project-Id-Version: HIB Floating Contact 1.0.3\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-12-15 00:00+0000\n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
@@ -53,7 +53,7 @@ msgstr ""
 msgid "Button text and icon"
 msgstr ""
 
-#: product.php:276
+#: product.php:287
 msgid "Check these contact details"
 msgstr ""
 
@@ -77,7 +77,7 @@ msgstr ""
 msgid "Contact methods"
 msgstr ""
 
-#: product.php:296
+#: product.php:307
 msgid "Contact us"
 msgstr ""
 
@@ -111,7 +111,7 @@ msgid ""
 " its details."
 msgstr ""
 
-#: product.php:240
+#: product.php:251
 msgid "Drag to reorder"
 msgstr ""
 
@@ -143,7 +143,7 @@ msgstr ""
 msgid "Erase settings when this plugin is deleted"
 msgstr ""
 
-#: product.php:282
+#: product.php:293
 msgid "Example only. Add a contact method before publishing."
 msgstr ""
 
@@ -203,15 +203,15 @@ msgstr ""
 msgid "Mobile distance (px)"
 msgstr ""
 
-#: product.php:239
+#: product.php:250
 msgid "Move canceled"
 msgstr ""
 
-#: product.php:238
+#: product.php:249
 msgid "Move down"
 msgstr ""
 
-#: product.php:238
+#: product.php:249
 msgid "Move up"
 msgstr ""
 
@@ -247,7 +247,7 @@ msgstr ""
 msgid "Portrait or logo"
 msgstr ""
 
-#: product.php:239
+#: product.php:250
 msgid "Position"
 msgstr ""
 

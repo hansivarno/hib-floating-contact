@@ -369,6 +369,26 @@ function symbol( string $icon ): string {
 }
 
 /**
+ * Both standalone plugins ship the same layout helper. WordPress loads it once.
+ */
+function extra_assets(): void {
+	if ( is_admin() ) {
+		return;
+	}
+	wp_enqueue_style( 'hibe-floating-v1', URL . 'floating.css', array(), VERSION );
+	wp_enqueue_script(
+		'hibe-floating-v1',
+		URL . 'floating.js',
+		array(),
+		VERSION,
+		array(
+			'in_footer' => true,
+			'strategy'  => 'defer',
+		)
+	);
+}
+
+/**
  * Only enqueue the contact control when a valid channel is available.
  */
 function boot(): void {
