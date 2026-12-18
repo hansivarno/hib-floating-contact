@@ -4,7 +4,7 @@ Tags: floating contact, contact buttons, phone, messaging
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -35,7 +35,13 @@ If no button appears, check the main switch, method switches, valid values, incl
 
 **Privacy**
 
-The plugin runs on your site and does not send usage data to HIB Tools. Following a contact link opens the app or website you selected. A provider receives the destination and request when the visitor follows that link. No remote chat widget or map is embedded.
+All features work locally without sharing. See External services for optional, private website sharing. Following a contact link opens the app or website you selected. A provider receives the destination and request when the visitor follows that link. No remote chat widget or map is embedded.
+
+== External services ==
+
+Website sharing is optional and off by default. Only an administrator who checks the consent box and selects Share once sends the website domain (no URL path), plugin identifier and a random removal key to HIB Tools at plugins.hansivar.no. This lets the developer privately see where this plugin is used. There is no background reporting. The service records the submission time and a hash of the key. It expires after 90 days. To remove it sooner, choose Withdraw and delete submission in this plugin before uninstalling. A withdrawal sends the same three fields to identify your own submission. Uninstalling alone does not contact the service.
+
+[Service terms](https://www.hansivar.no/shop/terms/) · [Privacy policy](https://www.hansivar.no/shop/privacy/)
 
 == Installation ==
 
@@ -70,12 +76,17 @@ Deactivation keeps your settings. To remove them on deletion, select Erase setti
 
 == Changelog ==
 
+= 1.0.2 =
+
+* Add optional, private website sharing for site administrators. Sharing is off by default.
+* Allow administrators to withdraw submissions or let them expire after 90 days.
+* Use WordPress.org updates and keep the settings page focused on this plugin.
+
 = 1.0.1 =
 
 * Use literal translation strings and validate settings before preview and save.
 * Improve handling of labels, form attributes, and save confirmations.
 * Filter public markup while preserving icons and controls.
-* Use WordPress.org updates and keep the settings page focused on this plugin.
 
 = 1.0.0 =
 
@@ -85,7 +96,7 @@ Deactivation keeps your settings. To remove them on deletion, select Erase setti
 
 == Upgrade Notice ==
 
-= 1.0.1 =
+= 1.0.2 =
 
 This edition uses WordPress.org updates. Existing settings and content are preserved when you replace the previous HIB edition in place.
 

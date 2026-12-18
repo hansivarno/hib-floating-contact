@@ -6,7 +6,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: HIB Floating Contact 1.0.1\n"
+"Project-Id-Version: HIB Floating Contact 1.0.2\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-12-15 00:00+0000\n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.10.3\n"
 
-#: panel.php:59
+#: panel.php:61 sharing.php:76
 msgid "Access denied."
 msgstr ""
 
@@ -57,7 +57,7 @@ msgstr ""
 msgid "Check these contact details"
 msgstr ""
 
-#: hib-floating-contact.php:202 panel.php:153
+#: hib-floating-contact.php:202 panel.php:155
 msgid "Choose image"
 msgstr ""
 
@@ -93,7 +93,7 @@ msgstr ""
 msgid "Custom local icon"
 msgstr ""
 
-#: panel.php:198
+#: panel.php:200
 msgid "Dark mode"
 msgstr ""
 
@@ -139,7 +139,7 @@ msgstr ""
 msgid "Enter your username without the site address."
 msgstr ""
 
-#: panel.php:211
+#: panel.php:213
 msgid "Erase settings when this plugin is deleted"
 msgstr ""
 
@@ -159,6 +159,10 @@ msgstr ""
 msgid "How can we help?"
 msgstr ""
 
+#: sharing.php:173
+msgid "I am authorized and agree to share this domain for this plugin."
+msgstr ""
+
 #: product.php:81
 msgid "Icon color"
 msgstr ""
@@ -171,7 +175,7 @@ msgstr ""
 msgid "Left"
 msgstr ""
 
-#: panel.php:218
+#: panel.php:220
 msgid "Live preview"
 msgstr ""
 
@@ -211,11 +215,15 @@ msgstr ""
 msgid "Move up"
 msgstr ""
 
+#: sharing.php:145
+msgid "Nothing was sent. Check the domain and your consent."
+msgstr ""
+
 #: product.php:75
 msgid "Order of methods"
 msgstr ""
 
-#: panel.php:190
+#: panel.php:192
 msgid "Original settings restored."
 msgstr ""
 
@@ -231,7 +239,7 @@ msgstr ""
 msgid "Placement"
 msgstr ""
 
-#: panel.php:208
+#: panel.php:210
 msgid "Plugin preferences"
 msgstr ""
 
@@ -243,19 +251,27 @@ msgstr ""
 msgid "Position"
 msgstr ""
 
-#: panel.php:39
+#: panel.php:41
 msgid "Preview unavailable. Check your values and try again."
+msgstr ""
+
+#: sharing.php:177
+msgid "Privacy policy"
+msgstr ""
+
+#: sharing.php:149
+msgid "Removal could not be confirmed. Please try again."
 msgstr ""
 
 #: hib-floating-contact.php:202
 msgid "Remove"
 msgstr ""
 
-#: panel.php:225
+#: panel.php:227
 msgid "Restore defaults"
 msgstr ""
 
-#: panel.php:40
+#: panel.php:42
 msgid "Restore the original settings?"
 msgstr ""
 
@@ -271,7 +287,7 @@ msgstr ""
 msgid "SMS"
 msgstr ""
 
-#: panel.php:224
+#: panel.php:226
 msgid "Save changes"
 msgstr ""
 
@@ -287,12 +303,36 @@ msgstr ""
 msgid "Separate IDs with commas or leave blank for the whole site."
 msgstr ""
 
-#: panel.php:179
+#: panel.php:181
 msgid "Settings"
 msgstr ""
 
-#: panel.php:190
+#: panel.php:192
 msgid "Settings saved."
+msgstr ""
+
+#: sharing.php:174
+msgid "Share once"
+msgstr ""
+
+#: sharing.php:154
+msgid "Share your website with HIB Tools (optional)"
+msgstr ""
+
+#: sharing.php:167
+msgid "Shared once. No ongoing tracking. Expires on"
+msgstr ""
+
+#: sharing.php:148
+msgid "Sharing could not be confirmed."
+msgstr ""
+
+#: sharing.php:157
+msgid "Sharing requires a public domain name."
+msgstr ""
+
+#: sharing.php:146
+msgid "Sharing stopped. Your submission has been removed."
 msgstr ""
 
 #: product.php:72
@@ -311,12 +351,32 @@ msgstr ""
 msgid "Show only on these page or post IDs"
 msgstr ""
 
+#: sharing.php:171
+msgid ""
+"Show the developer where this plugin is used. Send the domain above, "
+"plugin ID and a random removal key once to plugins.hansivar.no. Only HIB "
+"administrators can see the submission. No publication or visitor "
+"tracking."
+msgstr ""
+
 #: product.php:67
 msgid "Side"
 msgstr ""
 
 #: product.php:73
 msgid "Side on mobile"
+msgstr ""
+
+#: sharing.php:165
+msgid ""
+"Status unknown. Use the removal button to cancel any submission before "
+"trying again."
+msgstr ""
+
+#: sharing.php:172
+msgid ""
+"The submission expires after 90 days. You can delete it here sooner. "
+"Uninstalling does not withdraw it. All features work without sharing."
 msgstr ""
 
 #: product.php:64
@@ -333,7 +393,15 @@ msgid ""
 "link."
 msgstr ""
 
-#: panel.php:196
+#: panel.php:198
 msgid "User guide"
+msgstr ""
+
+#: sharing.php:169
+msgid "Withdraw and delete submission"
+msgstr ""
+
+#: sharing.php:147
+msgid "Your website was shared privately with HIB Tools."
 msgstr ""
 
