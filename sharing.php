@@ -5,7 +5,7 @@
  * @package HIB_Essentials
  */
 
-namespace HIB\Essentials\HibFloatingContact;
+namespace HansIvar\Essentials\HibFloatingContact;
 
 defined( 'ABSPATH' ) || exit;
 

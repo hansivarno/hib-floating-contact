@@ -5,26 +5,33 @@
  * @package HIB_Essentials
  */
 
-namespace HIB\Essentials\HibFloatingContact;
+namespace HansIvar\Essentials\HibFloatingContact;
 
 defined( 'ABSPATH' ) || exit;
 
 require_once __DIR__ . '/sharing.php';
 
+// Let older HIB plugins register their shared menu first.
 add_action(
 	'admin_menu',
 	static function () {
 		global $menu;
-		if ( ! in_array( 'hib-tools', array_column( (array) $menu, 2 ), true ) ) {
-			add_menu_page( 'HIB Tools', 'HIB Tools', 'manage_options', 'hib-tools', __NAMESPACE__ . '\panel', 'dashicons-admin-tools', 25 );
-			add_action( 'load-toplevel_page_hib-tools', __NAMESPACE__ . '\panel_assets' );
+		$parents = array_column( (array) $menu, 2 );
+		$parent  = 'hansivar-tools';
+		if ( ! in_array( $parent, $parents, true ) ) {
+			if ( in_array( 'hib-tools', $parents, true ) ) {
+				$parent = 'hib-tools';
+			} else {
+				$top = add_menu_page( 'HIB Tools', 'HIB Tools', 'manage_options', $parent, __NAMESPACE__ . '\panel', 'dashicons-admin-tools', 80 );
+				add_action( 'load-' . $top, __NAMESPACE__ . '\panel_assets' );
+			}
 		}
-		$hook = add_submenu_page( 'hib-tools', TITLE, substr( TITLE, 4 ), 'manage_options', SLUG, __NAMESPACE__ . '\panel' );
+		$hook = add_submenu_page( $parent, TITLE, substr( TITLE, 4 ), 'manage_options', SLUG, __NAMESPACE__ . '\panel' );
 		if ( $hook ) {
 			add_action( 'load-' . $hook, __NAMESPACE__ . '\panel_assets' );
 		}
 	},
-	30
+	PHP_INT_MAX
 );
 
 /**

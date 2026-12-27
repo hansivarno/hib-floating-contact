@@ -41,6 +41,9 @@
 	font-weight: 650;
 	box-shadow: 0 6px 16px #132f3940;
 }
+@supports (color: contrast-color(white)) {
+	.hibe-fc-auto-ink button.hibe-fc-button { color: contrast-color(var(--fc-bg)); }
+}
 .hibe-fc-button span { padding-right: .25em; }
 .hibe-fc button.hibe-fc-button:hover { box-shadow: 0 8px 20px #132f3977; }
 .hibe-fc svg, .hibe-fc img { display: block; flex-shrink: 0; width: 24px; height: 24px; object-fit: cover; }

@@ -13,3 +13,15 @@ button.hibbt:not(.hibbt-preview) { bottom: var(--hibbt-base); }
 .hibe-fc:not(.hibe-fc-preview) .hibe-fc-menu {
 	max-height: max(60px, var(--hib-menu-room, calc(100dvh - var(--fc-bottom) - 145px)) - env(safe-area-inset-top, 0px));
 }
+/* Compact only neighboring phone controls. Leave menu items and previews alone. */
+button.hibbt[data-hib-stack] { --hibbt-diameter: 46px; }
+button.hibbt[data-hib-stack] .hibbt-text,
+.hibe-fc-icon-only[data-hib-stack] .hibe-fc-button span { display: none; }
+#hib-lock-trigger[data-hib-stack],
+.hibe-fc[data-hib-stack]:is(.hibe-fc-icon-only, :not(:has(.hibe-fc-button span))) button.hibe-fc-button {
+	width: 46px;
+	height: 46px;
+	min-width: 46px;
+	min-height: 46px;
+	padding: 0;
+}

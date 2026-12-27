@@ -6,7 +6,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: HIB Floating Contact 1.0.3\n"
+"Project-Id-Version: HIB Floating Contact 1.0.4\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-12-15 00:00+0000\n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.10.3\n"
 
-#: panel.php:61 sharing.php:76
+#: panel.php:68 sharing.php:76
 msgid "Access denied."
 msgstr "Ingen tilgang."
 
@@ -55,11 +55,11 @@ msgstr "Knappetekst (valgfritt)"
 msgid "Button text and icon"
 msgstr "Knappetekst og ikon"
 
-#: product.php:287
+#: product.php:304
 msgid "Check these contact details"
 msgstr "Kontroller disse kontaktopplysningene"
 
-#: hib-floating-contact.php:202 panel.php:155
+#: hib-floating-contact.php:202 panel.php:162
 msgid "Choose image"
 msgstr "Velg bilde"
 
@@ -79,7 +79,7 @@ msgstr "Kontaktknapp"
 msgid "Contact methods"
 msgstr "Kontaktmetoder"
 
-#: product.php:307
+#: product.php:331
 msgid "Contact us"
 msgstr "Kontakt oss"
 
@@ -95,7 +95,7 @@ msgstr "Egen lenke"
 msgid "Custom local icon"
 msgstr "Eget lokalt ikon"
 
-#: panel.php:200
+#: panel.php:207
 msgid "Dark mode"
 msgstr "Mørk modus"
 
@@ -143,11 +143,11 @@ msgstr "Skriv inn hele lenken til LinkedIn-profilen eller bedriftssiden."
 msgid "Enter your username without the site address."
 msgstr "Skriv inn brukernavnet uten nettadressen."
 
-#: panel.php:213
+#: panel.php:220
 msgid "Erase settings when this plugin is deleted"
 msgstr "Fjern innstillingene når utvidelsen slettes"
 
-#: product.php:293
+#: product.php:310
 msgid "Example only. Add a contact method before publishing."
 msgstr "Bare et eksempel. Legg til en kontaktmetode før publisering."
 
@@ -173,6 +173,14 @@ msgstr ""
 msgid "Icon color"
 msgstr "Ikonfarge"
 
+#: product.php:66
+msgid ""
+"If contrast is too low, the button automatically uses black or white. "
+"Your color stays saved."
+msgstr ""
+"Ved lav kontrast bruker knappen automatisk svart eller hvitt. Fargevalget"
+" ditt er fortsatt lagret."
+
 #: product.php:18
 msgid "Include the country code, for example +1 202 555 0142."
 msgstr "Ta med landskoden, for eksempel +1 202 555 0142."
@@ -181,7 +189,7 @@ msgstr "Ta med landskoden, for eksempel +1 202 555 0142."
 msgid "Left"
 msgstr "Venstre"
 
-#: panel.php:220
+#: panel.php:227
 msgid "Live preview"
 msgstr "Forhåndsvisning"
 
@@ -229,7 +237,7 @@ msgstr "Ingenting ble sendt. Kontroller domenet og samtykket."
 msgid "Order of methods"
 msgstr "Rekkefølge på kontaktmetoder"
 
-#: panel.php:192
+#: panel.php:199
 msgid "Original settings restored."
 msgstr "Standardinnstillingene er gjenopprettet."
 
@@ -245,7 +253,7 @@ msgstr "Telefon"
 msgid "Placement"
 msgstr "Plassering"
 
-#: panel.php:210
+#: panel.php:217
 msgid "Plugin preferences"
 msgstr "Valg for utvidelsen"
 
@@ -257,7 +265,7 @@ msgstr "Portrett eller logo"
 msgid "Position"
 msgstr "Plass"
 
-#: panel.php:41
+#: panel.php:48
 msgid "Preview unavailable. Check your values and try again."
 msgstr "Forhåndsvisning er utilgjengelig. Sjekk verdiene og prøv igjen."
 
@@ -273,11 +281,11 @@ msgstr "Sletting kunne ikke bekreftes. Prøv igjen."
 msgid "Remove"
 msgstr "Fjern"
 
-#: panel.php:227
+#: panel.php:234
 msgid "Restore defaults"
 msgstr "Gjenopprett standardvalg"
 
-#: panel.php:42
+#: panel.php:49
 msgid "Restore the original settings?"
 msgstr "Gjenopprette de opprinnelige innstillingene?"
 
@@ -293,7 +301,7 @@ msgstr "Høyre"
 msgid "SMS"
 msgstr "SMS"
 
-#: panel.php:226
+#: panel.php:233
 msgid "Save changes"
 msgstr "Lagre endringer"
 
@@ -309,11 +317,11 @@ msgstr "Send"
 msgid "Separate IDs with commas or leave blank for the whole site."
 msgstr "Skill ID-ene med komma, eller la feltet stå tomt for hele nettstedet."
 
-#: panel.php:181
+#: panel.php:188
 msgid "Settings"
 msgstr "Innstillinger"
 
-#: panel.php:192
+#: panel.php:199
 msgid "Settings saved."
 msgstr "Innstillingene er lagret."
 
@@ -409,7 +417,7 @@ msgstr ""
 "Oppgi et internasjonalt nummer som starter med + eller en HTTPS-lenke til"
 " signal.me."
 
-#: panel.php:198
+#: panel.php:205
 msgid "User guide"
 msgstr "Brukerveiledning"
 

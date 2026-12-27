@@ -5,7 +5,7 @@
  * @package HIB_Essentials
  */
 
-namespace HIB\Essentials\HibFloatingContact;
+namespace HansIvar\Essentials\HibFloatingContact;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -122,6 +122,7 @@ function fields(): array {
 			'label'   => __( 'Button text and icon', 'hib-floating-contact' ),
 			'default' => '#ffffff',
 			'group'   => $look,
+			'help'    => __( 'If contrast is too low, the button automatically uses black or white. Your color stays saved.', 'hib-floating-contact' ),
 		),
 		'side'          => array(
 			'type'    => 'select',
@@ -434,6 +435,23 @@ function admin_extra(): void {
 }
 
 /**
+ * Calculate relative luminance from a validated three- or six-digit sRGB color.
+ *
+ * @param string $color Hexadecimal color.
+ * @return float
+ */
+function button_luminance( string $color ): float {
+	$hex   = substr( $color, 1 );
+	$short = 3 === strlen( $hex );
+	$rgb   = array();
+	foreach ( str_split( $hex, $short ? 1 : 2 ) as $part ) {
+		$value = hexdec( $short ? $part . $part : $part ) / 255;
+		$rgb[] = $value <= 0.04045 ? $value / 12.92 : ( ( $value + 0.055 ) / 1.055 ) ** 2.4;
+	}
+	return 0.2126 * $rgb[0] + 0.7152 * $rgb[1] + 0.0722 * $rgb[2];
+}
+
+/**
  * Build a contact menu or route directly to the first valid channel.
  *
  * @param array $s       Normalized settings.
@@ -476,18 +494,25 @@ function render( array $s, bool $preview = false ): string {
 			$contacts['phone'] = array( $methods['phone'][0], 'tel:+12025550142' );
 		}
 	}
-	$style = '--fc-bg:' . $s['color'] . ';--fc-ink:' . $s['ink'] . ';--fc-space:' . $s['offset'] . 'px;--fc-mobile-space:' . $s['mobile_offset'] . 'px';
-	$cls   = 'hibe-fc hibe-fc-' . $s['design'] . ' hibe-fc-' . $s['side'] . ' hibe-fc-small-' . $s['mobile_side'];
-	$cls  .= $preview ? ' hibe-fc-preview' : '';
-	$cls  .= $s['mobile'] ? '' : ' hibe-fc-desktop';
-	$cls  .= $s['mobile_text'] ? '' : ' hibe-fc-icon-only';
-	$root  = '<div class="' . esc_attr( $cls ) . '" style="' . esc_attr( $style ) . '" hidden>';
-	$first = reset( $contacts );
-	$menu  = wp_unique_id( 'hibe-contact-' );
-	$label = '' !== $s['text'] ? $s['text'] : __( 'Contact us', 'hib-floating-contact' );
-	$attrs = $s['direct'] ? ' data-contact-url="' . esc_attr( $first[1] ) . '" aria-label="' . esc_attr( $s['text'] ? $label . ' · ' . $first[0] : $first[0] ) . '"' :
+	// The SVG and optional text share one foreground. Keep the saved choice
+	// when readable, otherwise supply the higher-contrast fallback for older browsers.
+	$background = button_luminance( $s['color'] ) + 0.05;
+	$foreground = button_luminance( $s['ink'] ) + 0.05;
+	$automatic  = max( $background, $foreground ) < 4.5 * min( $background, $foreground );
+	$ink        = $automatic ? ( $background / 0.05 >= 1.05 / $background ? '#000000' : '#ffffff' ) : $s['ink'];
+	$style      = '--fc-bg:' . $s['color'] . ';--fc-ink:' . $ink . ';--fc-space:' . $s['offset'] . 'px;--fc-mobile-space:' . $s['mobile_offset'] . 'px';
+	$cls        = 'hibe-fc hibe-fc-' . $s['design'] . ' hibe-fc-' . $s['side'] . ' hibe-fc-small-' . $s['mobile_side'];
+	$cls       .= $automatic ? ' hibe-fc-auto-ink' : '';
+	$cls       .= $preview ? ' hibe-fc-preview' : '';
+	$cls       .= $s['mobile'] ? '' : ' hibe-fc-desktop';
+	$cls       .= $s['mobile_text'] ? '' : ' hibe-fc-icon-only';
+	$root       = '<div class="' . esc_attr( $cls ) . '" style="' . esc_attr( $style ) . '" hidden>';
+	$first      = reset( $contacts );
+	$menu       = wp_unique_id( 'hibe-contact-' );
+	$label      = '' !== $s['text'] ? $s['text'] : __( 'Contact us', 'hib-floating-contact' );
+	$attrs      = $s['direct'] ? ' data-contact-url="' . esc_attr( $first[1] ) . '" aria-label="' . esc_attr( $s['text'] ? $label . ' · ' . $first[0] : $first[0] ) . '"' :
 		' aria-expanded="false" aria-controls="' . esc_attr( $menu ) . '" aria-label="' . esc_attr( $label ) . '"';
-	$root .= '<button type="button" class="hibe-fc-button"' . ( $preview ? '' : ' data-hibe-contact' ) . $attrs . '>' . symbol( $s['icon'] ) . ( $s['text'] ? '<span>' . esc_html( $s['text'] ) . '</span>' : '' ) . '</button>';
+	$root      .= '<button type="button" class="hibe-fc-button"' . ( $preview ? '' : ' data-hibe-contact' ) . $attrs . '>' . symbol( $s['icon'] ) . ( $s['text'] ? '<span>' . esc_html( $s['text'] ) . '</span>' : '' ) . '</button>';
 	if ( ! $s['direct'] ) {
 		$root .= '<div class="hibe-fc-menu" id="' . esc_attr( $menu ) . '" role="group" aria-label="' . esc_attr( $label ) . '" hidden>';
 		$photo = local_image( (int) $s['photo'] );

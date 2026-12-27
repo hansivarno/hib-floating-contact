@@ -6,6 +6,8 @@
 	const back = 'button.hibbt:not(.hibbt-preview)';
 	const bubble = '#hibww-floating-bubble';
 	const lock = '#hib-lock-trigger';
+	const stackable = [contact, back, lock].join(',');
+	const phone = matchMedia('(max-width: 640px), (pointer: coarse) and (max-width: 960px) and (max-height: 500px)');
 	const order = [bubble, lock, '[data-hib-floating]', contact, back];
 	const controls = order.join(',');
 	const fixed = ['#wpadminbar', '.hibab-bar', '.hibrt-bar', '#fm-sticky-dock', '.hhs-jump',
@@ -51,12 +53,48 @@
 		if (node.style.getPropertyValue(property) !== value) node.style.setProperty(property, value);
 	}
 
+	// Match the configured insets, not the translated positions or the width of
+	// a label. Compacting a button must not change which group it belongs to.
+	function phoneStack() {
+		const aligned = new Map();
+		const buttons = items.filter(node => node.matches(stackable));
+		if (phone.matches) {
+			const corners = new Map();
+			for (const node of buttons) {
+				const css = getComputedStyle(node);
+				if (css.position !== 'fixed' || !node.getClientRects().length ||
+					node.closest('.hib-pos-top-right,.hib-pos-top-left') ||
+					(!node.matches(back) && (css.visibility !== 'visible' || css.opacity === '0'))) continue;
+				// Each plugin can switch sides at a different viewport width.
+				const side = parseFloat(css.left) < parseFloat(css.right) ? 'left' : 'right';
+				const inset = parseFloat(css[side]);
+				const bottom = parseFloat(css.bottom);
+				const group = corners.get(side) || [];
+				group.push({node, inset, bottom});
+				corners.set(side, group);
+			}
+			for (const [side, group] of corners) {
+				// Respect intentionally separated placements. Prefer the persistent
+				// contact button so the column stays still when the arrow appears.
+				const base = group.find(b => b.node.matches(contact)) || group.find(b => b.node.matches(back));
+				if (!base) continue;
+				const near = group.filter(b => Math.abs(b.inset - base.inset) <= 32 && Math.abs(b.bottom - base.bottom) <= 44);
+				if (near.length > 1) {
+					for (const b of near) aligned.set(b.node, {side, inset: base.inset});
+				}
+			}
+		}
+		for (const node of buttons) node.toggleAttribute('data-hib-stack', aligned.has(node));
+		return aligned;
+	}
+
 	function layout() {
 		if (pending) cancelAnimationFrame(pending);
 		pending = 0;
 		const width = document.documentElement.clientWidth;
 		const height = document.documentElement.clientHeight;
 		const obstacles = [], movable = [], updates = [];
+		const stack = phoneStack();
 		// Read all boxes before changing any style. Undo our own translation in memory.
 		for (const node of items) {
 			const css = getComputedStyle(node);
@@ -97,7 +135,9 @@
 		// Stable order keeps persistent controls still when the scroll button appears.
 		for (const box of movable.sort((a, b) => a.priority - b.priority)) {
 			const {node, left, top, w, h, menu} = box;
-			let {x, y} = fit(box, obstacles, width, height);
+			const align = stack.get(node);
+			const preferred = align ? (align.side === 'left' ? align.inset : width - align.inset - w) : left;
+			let {x, y} = fit({...box, left: preferred}, obstacles, width, height);
 			if (node.matches(contact)) {
 				// Keep the trigger still if a scrollable menu already fits above it.
 				const offset = menu ? menu.offsetLeft : 0;
@@ -114,7 +154,7 @@
 				if (menu && available() < 60) {
 					const extra = 60 + gap;
 					const edge = Math.min(0, offset);
-					const placed = fit({...box, left: left + edge, top: top - extra,
+					const placed = fit({...box, left: preferred + edge, top: top - extra,
 						w: Math.max(w, offset + span) - edge, h: h + extra}, obstacles, width, height);
 					x = placed.x - edge;
 					y = placed.y + extra;
@@ -165,6 +205,7 @@
 			}
 		}).observe(document.body, {childList: true, subtree: true, attributes: true, attributeFilter: ['data-hib-floating']});
 		for (const type of ['resize', 'pageshow', 'load']) window.addEventListener(type, queue);
+		phone.addEventListener('change', queue);
 		window.visualViewport?.addEventListener('resize', queue);
 		document.addEventListener('hibe:bar', queue);
 		document.addEventListener('transitionend', event => {

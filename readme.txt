@@ -4,7 +4,7 @@ Tags: floating contact, contact buttons, phone, messaging
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -76,12 +76,19 @@ Deactivation keeps your settings. To remove them on deletion, select Erase setti
 
 == Changelog ==
 
+= 1.0.4 =
+
+* Place the HIB Tools menu lower in the WordPress dashboard and reuse an existing HIB menu when available.
+* Use a longer PHP namespace and menu identifier while preserving saved settings, blocks and shortcodes.
+* Align stacked phone buttons and keep contact menus separate from their neighbors.
+* Automatically use contrasting text and icons on the contact button when the saved colors are difficult to read. Keep the original preference.
+* Use WordPress.org updates and keep the settings page focused on this plugin.
+
 = 1.0.3 =
 
 * Stack the contact button with other floating controls on phones and larger screens.
 * Keep the contact menu scrollable when the button moves up to make room.
 * Allow space for the Footer Manager mobile dock, FrontPage navigation arrows and Header Master search controls.
-* Use WordPress.org updates and keep the settings page focused on this plugin.
 
 = 1.0.2 =
 
@@ -103,7 +110,7 @@ Deactivation keeps your settings. To remove them on deletion, select Erase setti
 
 == Upgrade Notice ==
 
-= 1.0.3 =
+= 1.0.4 =
 
 This edition uses WordPress.org updates. Existing settings and content are preserved when you replace the previous HIB edition in place.
 
